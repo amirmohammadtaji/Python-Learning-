@@ -1,11 +1,11 @@
 # Day 04 - List Practice
 # Author: Amir Mohammad Taji
 # Concepts Used:
-# - List
 # - append()
 # - remove()
 # - sort()
 # - len()
+# - List
 # ==========================================
 
 skills = ["Python",
