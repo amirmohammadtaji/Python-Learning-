@@ -1,10 +1,10 @@
 # Project: Even & Odd Counter
 # Author: Amir Mohammad Taji
 # Concepts Used:
-# - input()
 # - split()
-# - for Loop
+# - input()
 # - if / else
+# - for Loop
 # ==========================================
 
 print("========== Even & Odd Counter ==========")
