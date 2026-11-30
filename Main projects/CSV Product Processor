@@ -12,14 +12,13 @@
 # - Save processed data to a new CSV file
 # - Display processed products
 # Concepts Used:
-# - csv module
+# - Lists
+# - Csv module
 # - Functions
 # - Dictionaries
-# - Lists
 # - File Handling
 # - csv.DictReader
 # - csv.DictWriter
-# - for Loop
 # - Type Conversion
 # - if __name__ == "__main__"
 # ==========================================
