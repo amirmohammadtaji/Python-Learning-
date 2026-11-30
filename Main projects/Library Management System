@@ -18,12 +18,12 @@
 # - Lists
 # - Dictionaries
 # - for Loop
-# - Conditional Statements
-# - User Input
-# - return
-# - if __name__ == "__main__"
 # - Modules
-# - import
+# - impor
+# - return
+# - tUser Input
+# - Conditional Statements
+# - if __name__ == "__main__"
 # ======================================================
 class Library:
     def __init__(self):
