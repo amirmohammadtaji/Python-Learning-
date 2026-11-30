@@ -3,12 +3,12 @@
 # Concepts Used:
 # - Functions
 # - return
-# - while Loop
-# - if / else
 # - random
-# - User Input
+# - if / else
 # - f-Strings
-# ===========================================
+# - User Input
+# - while Loop
+# ============================================
 import random
 
 def welcom():
