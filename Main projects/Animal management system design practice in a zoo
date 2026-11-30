@@ -24,11 +24,13 @@ class Animal():
      
     def open(self):
         print(
-            f"Animal namme is: {self.name} the species is : {self.species} and age is {self.age} with {self.sound} sound")
+            f"Animal namme is: {self.name} the species is : {self.species} and age is {self.age} with {self.sound} sound"
+        )
 
     def info(self):
             print(
-                f"Name:{self.name}\n Species:{self.species}\n Age:{self.age}\n sound :{self.sound}")
+                f"Name:{self.name}\n Species:{self.species}\n Age:{self.age}\n sound :{self.sound}"
+        )
     def make_sound(self):
         print(
             f"{self.name} makes {self.sound}"
