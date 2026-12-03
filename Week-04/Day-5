@@ -6,13 +6,13 @@
 # - break
 # - try / except / else
 # - while True
-# ==========================================
+# ============================================
 
 
 while True:
     try:
-        num1 = int(input('Enter first number: '))
-        num2 = int(input("enter second number: "))
+        num1 = int(input("Enter first number:"))
+        num2 = int(input('enter second number: '))
         break
     except ValueError:
         print("Please enter a valid number")
