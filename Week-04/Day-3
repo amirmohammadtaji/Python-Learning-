@@ -20,6 +20,6 @@ def skyline(*args):
     return max_height
 
 
-print(skyline(3, 7, 15, 2, 9))  
+print(skyline(5, 9, 17, 4, 11))  
 print(skyline(1, 1, 1, 1))      
 print(skyline())               
