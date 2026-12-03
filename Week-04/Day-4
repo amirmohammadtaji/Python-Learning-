@@ -14,9 +14,7 @@ class Book():
         self.name = name
 
     def open(self):
-        print(
-            f"opened the {self.name} in last page ({self.pages}) page"
-            )
+        print(f"opened the {self.name} in last page ({self.pages}) page")
 
 
 class darci():
@@ -27,9 +25,7 @@ class darci():
         self.paye = paye
 
     def open(self):
-        print(
-            f"opened {self.name} which has {self.pages} page"
-            )
+        print(f"opened {self.name} which has {self.pages} page")
 
 
 Darci = darci("Riyazi", 3, "300 Notics", 120)
